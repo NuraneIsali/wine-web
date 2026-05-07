@@ -1,0 +1,98 @@
+/* About Page Styles */
+
+.about-container {
+  padding: 80px 20px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  margin-bottom: 100px;
+}
+
+.section-title {
+  font-size: 36px;
+  color: var(--primary);
+  margin-bottom: 24px;
+}
+
+.lead-text {
+  font-size: 20px;
+  color: var(--text-dark);
+  font-weight: 500;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.about-text p {
+  color: var(--gray);
+  margin-bottom: 16px;
+  line-height: 1.8;
+}
+
+.rounded-img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  background-color: var(--bg-dark);
+  color: white;
+  padding: 60px;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 100px;
+}
+
+.stat-box h3 {
+  font-size: 48px;
+  color: var(--secondary);
+  margin-bottom: 10px;
+}
+
+.stat-box p {
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #ccc;
+}
+
+.cta-section {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 60px 0;
+}
+
+.cta-section h2 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.cta-section p {
+  color: var(--gray);
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .stats-container {
+    padding: 40px 20px;
+  }
+}
